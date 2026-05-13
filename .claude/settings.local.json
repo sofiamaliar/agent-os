@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Force)",
+      "Bash(Select-Object -First 30)",
+      "Bash(claude skill *)",
+      "Bash(Get-Command claude *)",
+      "Bash(Select-Object -ExpandProperty Source)",
+      "PowerShell(Get-Command *)",
+      "PowerShell(claude skill *)",
+      "PowerShell(claude *)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "PowerShell(Get-ChildItem *)"
+    ]
+  }
+}
