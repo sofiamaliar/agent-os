@@ -11,7 +11,8 @@
       "PowerShell(claude *)",
       "WebFetch(domain:github.com)",
       "WebFetch(domain:raw.githubusercontent.com)",
-      "PowerShell(Get-ChildItem *)"
+      "PowerShell(Get-ChildItem *)",
+      "Skill(update-config)"
     ]
   }
 }
